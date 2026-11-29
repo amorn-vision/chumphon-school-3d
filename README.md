@@ -8,3 +8,8 @@
 - **ไลท์ติ้ง**: lights from sheets E-01/E-02/E-03 (fluorescent/long-tube fixtures with 1 or 2 tubes) plus S/SS switches. Each marker is rotated to match its fixture in the drawing.
 - **พัดลม**: fans from sheets E-04/E-05. Floor 1 fans (canteen) sit on column lines, so they're shown as wall/column fans. Floors 2–4 are ceiling fans.
 - The new types are drawn the same way as the other layers: one InstancedMesh per type per floor, rendered only on demand. The lights have no icons, to keep the page light.
+
+## Socket & switch layers (29 Nov 2026)
+- **ปลั๊กไฟ**: 233 receptacles from sheets E-04/E-05/E-06. 176 are labelled "2" and are probably duplex. 57 have no label: a row in the floor-1 canteen and hand-wash area. Mounting height is shown at about 0.30 m.
+- **สวิตช์ไฟ**: S/SS switches from E-01..E-03, moved out of the lighting layer. Mounting height is shown at about 1.20 m.
+- The lighting layer now shows fixtures only.
