@@ -13,3 +13,8 @@
 - **ปลั๊กไฟ**: 233 receptacles from sheets E-04/E-05/E-06. 176 are labelled "2" and are probably duplex. 57 have no label: a row in the floor-1 canteen and hand-wash area. Mounting height is shown at about 0.30 m.
 - **สวิตช์ไฟ**: S/SS switches from E-01..E-03, moved out of the lighting layer. Mounting height is shown at about 1.20 m.
 - The lighting layer now shows fixtures only.
+
+## Floor-finish layer (29 Nov 2026)
+- **วัสดุปูพื้น** (off by default): one merged overlay per floor and finish type. Tap a room to see its name, finish and net area.
+- Source: the "งานพื้น" notes list finishes F1–F7, but no plan carries a finish tag or hatch. Only stairs are coded (F4 granite treads, as the note describes them). All other rooms are marked "not specified".
+- Net area = floor footprint minus walls and columns, split at door openings.
