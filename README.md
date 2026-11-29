@@ -18,3 +18,7 @@
 - **วัสดุปูพื้น** (off by default): one merged overlay per floor and finish type. Tap a room to see its name, finish and net area.
 - Source: the "งานพื้น" notes list finishes F1–F7, but no plan carries a finish tag or hatch. Only stairs are coded (F4 granite treads, as the note describes them). All other rooms are marked "not specified".
 - Net area = floor footprint minus walls and columns, split at door openings.
+
+## Lift layer (29 Nov 2026)
+- **ลิฟต์**: shaft (2.90×2.90 m outline on the architectural plans), 1.5 m pit, car 1.60×1.50×2.37 m, and doors on floors 1–4, all built once.
+- Specs come from the lift vendor sheet (MRL passenger lift, 1000 kg / 13 persons, 60 m/min). That sheet says it serves floors 1 and 2 only, while the plans show a door on every floor. Flagged in the info card.
