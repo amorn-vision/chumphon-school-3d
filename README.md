@@ -3,3 +3,8 @@
 3D อาคารเรียน 4 ชั้น ร.ร.เทศบาล 1 บ้านท่าตะเภา จ.ชุมพร — ชั้น 1–4 / หลังคา + เปิดปิดตำแหน่ง CCTV, Wi-Fi, Access Control, PA, Fire alarm, แอร์, โซลาร์ (ร่างจากแบบ DWG)
 
 เพิ่มชั้น «นับคน (ข้อเสนอ)» — จุด fisheye ใหม่, ตัวเพิ่มในห้องใหญ่, และกล้องนับผ่านเส้นที่ทางเข้า/พักขั้นบันได
+
+## Lighting & fans layer (29 Nov 2026)
+- **ไลท์ติ้ง**: lights from sheets E-01/E-02/E-03 (fluorescent/long-tube fixtures with 1 or 2 tubes) plus S/SS switches. Each marker is rotated to match its fixture in the drawing.
+- **พัดลม**: fans from sheets E-04/E-05. Floor 1 fans (canteen) sit on column lines, so they're shown as wall/column fans. Floors 2–4 are ceiling fans.
+- The new types are drawn the same way as the other layers: one InstancedMesh per type per floor, rendered only on demand. The lights have no icons, to keep the page light.
